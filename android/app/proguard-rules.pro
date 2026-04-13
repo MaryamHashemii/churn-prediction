@@ -1,0 +1,3 @@
+-keepattributes *Annotation*
+-keep class com.churn.prediction.data.remote.dto.** { *; }
+-keep class com.churn.prediction.domain.model.** { *; }

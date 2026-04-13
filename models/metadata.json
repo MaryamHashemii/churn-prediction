@@ -1,0 +1,28 @@
+{
+  "best_model": "Logistic Regression",
+  "roc_auc": 0.8396057764344209,
+  "feature_names": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges",
+    "AvgChargePerMonth",
+    "TenureGroup",
+    "NumServices"
+  ]
+}
